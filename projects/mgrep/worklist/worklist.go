@@ -26,7 +26,7 @@ func NewJob(path string) Entry {
 }
 
 func (w *Worklist) Finalize(numWorkers int) {
-	for i := range numWorkers {
+	for range numWorkers {
 		w.Add(Entry{""})
 	}
 }
